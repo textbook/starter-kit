@@ -34,6 +34,7 @@ function buildLogger(config: Config): Logger {
 			...extraFormatters,
 		),
 		level: config.logLevel,
+		// eslint-disable-next-line @typescript-eslint/no-unsafe-class-instance-assignment
 		transports: [new transports.Console()],
 	});
 }

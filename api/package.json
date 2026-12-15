@@ -13,16 +13,16 @@
 	},
 	"dependencies": {
 		"express": "^5.3.0",
-		"helmet": "^8.3.0",
+		"helmet": "^8.3.1",
 		"logform": "^2.7.0",
 		"morgan": "^1.12.1",
-		"node-pg-migrate": "^9.0.0",
+		"node-pg-migrate": "^9.0.1",
 		"pg": "^8.23.1",
 		"triple-beam": "^1.4.1",
 		"winston": "^3.19.0"
 	},
 	"devDependencies": {
-		"@testcontainers/postgresql": "^12.2.1",
+		"@testcontainers/postgresql": "^12.2.2",
 		"@types/express": "^5.0.6",
 		"@types/morgan": "^1.9.10",
 		"@types/pg": "^8.23.1",
